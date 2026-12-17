@@ -1,0 +1,1223 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no">
+<meta name="format-detection" content="telephone=no">
+<title>足聚湾区 · 共赴新程 — 2027年大连理工大学大湾区校友足球联赛暨东莞校友会年会</title>
+<meta name="description" content="2027年1月9日，大连理工大学大湾区校友足球联赛暨东莞校友会年会，诚邀各位校友携家人拨冗赴会。">
+<style>
+  @font-face {
+    font-family: "Noto Serif SC";
+    src: url("fonts/NotoSerifSC-Regular.ttf") format("truetype");
+    font-weight: 400;
+    font-display: swap;
+  }
+  @font-face {
+    font-family: "Noto Serif SC";
+    src: url("fonts/NotoSerifSC-Bold.ttf") format("truetype");
+    font-weight: 600 700;
+    font-display: swap;
+  }
+
+  :root {
+    --blue-deep: #061d3a;
+    --blue: #0a2a5e;
+    --blue-mid: #1a5c8a;
+    --green: #1f7a5a;
+    --green-bright: #2ea073;
+    --gold: #d4a843;
+    --gold-soft: #e3c070;
+    --cream: #f8f5f0;
+    --white: #ffffff;
+    --text: #2c2c2c;
+    --text-light: #666;
+    --serif: "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+    --sans: "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Helvetica Neue", sans-serif;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: var(--sans);
+    color: var(--text);
+    background: var(--cream);
+    line-height: 1.8;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+
+  /* ── Page container ── */
+  .page {
+    max-width: 480px;
+    margin: 0 auto;
+    background: var(--white);
+    box-shadow: 0 0 60px rgba(0,0,0,0.08);
+    min-height: 100vh;
+    position: relative;
+    overflow: hidden;
+  }
+
+  /* ═══════════ 1. HERO ═══════════ */
+  .hero {
+    background:
+      radial-gradient(ellipse at 50% 18%, rgba(212,168,67,0.08) 0%, transparent 55%),
+      radial-gradient(ellipse at 85% 78%, rgba(31,122,90,0.16) 0%, transparent 55%),
+      linear-gradient(180deg, #041830 0%, var(--blue) 42%, #0d3470 100%);
+    color: var(--gold);
+    text-align: center;
+    padding: 3rem 1.8rem 6rem;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-lines {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 100%;
+    height: 46%;
+    max-height: 380px;
+    pointer-events: none;
+    z-index: 0;
+    -webkit-mask-image: linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.7) 18%, #000 40%);
+    mask-image: linear-gradient(180deg, transparent 0%, rgba(0,0,0,0.7) 18%, #000 40%);
+  }
+
+  .hero-content {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-emblem {
+    width: 68px;
+    height: 68px;
+    border: 1.5px solid rgba(212,168,67,0.5);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1.4rem;
+    color: var(--gold);
+    background: rgba(6,29,58,0.35);
+    box-shadow: 0 0 0 6px rgba(212,168,67,0.05);
+  }
+
+  .hero-org {
+    font-family: var(--serif);
+    font-size: 0.78rem;
+    letter-spacing: 0.32em;
+    opacity: 0.78;
+    margin-bottom: 1.3rem;
+  }
+
+  .hero-divider {
+    width: 46px;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+    opacity: 0.65;
+    margin-bottom: 1.3rem;
+  }
+
+  .hero-title {
+    font-family: var(--serif);
+    font-size: 1.72rem;
+    font-weight: 700;
+    line-height: 1.5;
+    letter-spacing: 0.08em;
+    margin-bottom: 0.9rem;
+    white-space: nowrap;
+  }
+
+  .hero-title-dot {
+    display: inline-block;
+    margin: 0 0.15rem;
+    color: var(--gold-soft);
+    font-weight: 400;
+  }
+
+  .hero-event {
+    font-family: var(--serif);
+    font-size: 0.78rem;
+    letter-spacing: 0.12em;
+    line-height: 1.9;
+    opacity: 0.82;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-info {
+    margin-top: 1.1rem;
+  }
+
+  .hero-date {
+    font-family: var(--serif);
+    font-size: 1.32rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    line-height: 1.5;
+  }
+
+  .hero-meta {
+    font-size: 0.82rem;
+    opacity: 0.78;
+    letter-spacing: 0.06em;
+    margin-top: 0.45rem;
+    line-height: 1.9;
+  }
+
+  .hero-subtitle {
+    font-family: var(--serif);
+    font-size: 0.78rem;
+    letter-spacing: 0.28em;
+    opacity: 0.68;
+    margin-top: 1.6rem;
+  }
+
+  .hero-scroll {
+    position: absolute;
+    bottom: 1.4rem;
+    left: 50%;
+    transform: translateX(-50%);
+    opacity: 0.5;
+    animation: float 2.5s ease-in-out infinite;
+    z-index: 1;
+    pointer-events: none;
+  }
+
+  @keyframes float {
+    0%, 100% { transform: translateX(-50%) translateY(0); }
+    50% { transform: translateX(-50%) translateY(7px); }
+  }
+
+  /* Photo-hero variant (used by compare.html?hero=photo) */
+  body.use-photo .hero {
+    background:
+      linear-gradient(180deg, rgba(4,24,48,0.62) 0%, rgba(10,42,94,0.5) 45%, rgba(4,24,48,0.78) 100%),
+      url("assets/hero-bg.jpg") center/cover no-repeat,
+      linear-gradient(180deg, #041830 0%, var(--blue) 42%, #0d3470 100%);
+  }
+  body.use-photo .hero-lines { display: none; }
+  body.use-photo .hero-content { text-shadow: 0 1px 10px rgba(4,24,48,0.6); }
+  body.use-photo:not(.photo-ready) .hero-lines {
+    display: block;
+    opacity: 0.25;
+  }
+  .photo-hint {
+    display: none;
+    position: absolute;
+    top: 0.8rem;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    font-size: 0.62rem;
+    letter-spacing: 0.04em;
+    color: rgba(255,255,255,0.75);
+    background: rgba(6,29,58,0.7);
+    border: 1px dashed rgba(255,255,255,0.3);
+    border-radius: 20px;
+    padding: 0.2rem 0.8rem;
+    white-space: nowrap;
+  }
+  body.use-photo:not(.photo-ready) .photo-hint { display: block; }
+
+  /* ── Section transitions ── */
+  .section-transition {
+    height: 56px;
+    position: relative;
+    z-index: 2;
+    pointer-events: none;
+  }
+
+  .trans-hero-intro {
+    background: linear-gradient(180deg, #0d3470 0%, rgba(10,42,94,0.6) 30%, var(--white) 100%);
+    margin-top: -1px;
+  }
+
+  .trans-intro-timeline {
+    background: linear-gradient(180deg, var(--white) 0%, rgba(248,245,240,0.6) 50%, var(--cream) 100%);
+  }
+
+  .trans-timeline-location {
+    background: linear-gradient(180deg, var(--cream) 0%, rgba(255,255,255,0.6) 50%, var(--white) 100%);
+  }
+
+  .trans-location-tips {
+    background: linear-gradient(180deg, var(--white) 0%, rgba(248,245,240,0.6) 50%, var(--cream) 100%);
+  }
+
+  .trans-tips-contact {
+    background: linear-gradient(180deg, var(--cream) 0%, rgba(255,255,255,0.6) 50%, var(--white) 100%);
+  }
+
+  .trans-contact-footer {
+    background: linear-gradient(180deg, var(--white) 0%, rgba(10,42,94,0.5) 50%, var(--blue) 100%);
+  }
+
+  /* ── Section shared ── */
+  .section {
+    padding: 3rem 1.8rem;
+    position: relative;
+  }
+
+  .section-title {
+    font-family: var(--serif);
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: var(--blue);
+    text-align: center;
+    margin-bottom: 0.3rem;
+    letter-spacing: 0.12em;
+  }
+
+  .section-sub {
+    text-align: center;
+    color: var(--text-light);
+    font-size: 0.76rem;
+    margin-bottom: 1.8rem;
+    letter-spacing: 0.08em;
+  }
+
+  .section-divider {
+    width: 36px;
+    height: 2px;
+    background: linear-gradient(90deg, var(--green), var(--gold));
+    margin: 0 auto 1.8rem;
+    opacity: 0.75;
+  }
+
+  /* ═══════════ 2. INVITATION ═══════════ */
+  .invite-bg { background: var(--white); }
+
+  .letter {
+    background: linear-gradient(180deg, #fbf9f4 0%, #f6f1e7 100%);
+    border: 1px solid rgba(212,168,67,0.28);
+    border-left: 3px solid var(--gold);
+    border-radius: 8px;
+    padding: 1.6rem 1.4rem 1.5rem;
+    font-family: var(--serif);
+    font-size: 0.86rem;
+    line-height: 2.05;
+    color: var(--text);
+    text-align: justify;
+  }
+
+  .letter p + p { margin-top: 0.55rem; }
+  .letter p { text-indent: 2em; }
+  .letter p.letter-salute { text-indent: 0; font-weight: 700; color: var(--blue); }
+  .letter p.letter-sign {
+    text-indent: 0;
+    text-align: right;
+    margin-top: 1rem;
+    color: var(--blue);
+    line-height: 1.9;
+  }
+  .letter-sign small {
+    display: block;
+    font-size: 0.74rem;
+    color: var(--text-light);
+    letter-spacing: 0.06em;
+  }
+
+  .chapter-cards {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0.9rem;
+    margin-top: 1.6rem;
+  }
+
+  .chapter-card {
+    padding: 1.3rem 0.9rem 1.2rem;
+    text-align: center;
+    border-radius: 8px;
+    border: 1px solid rgba(10,42,94,0.09);
+    background: var(--white);
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+
+  .chapter-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(10,42,94,0.06);
+  }
+
+  .chapter-card-label {
+    display: inline-block;
+    font-size: 0.64rem;
+    letter-spacing: 0.14em;
+    color: var(--gold);
+    border: 1px solid rgba(212,168,67,0.7);
+    padding: 0.12rem 0.65rem;
+    border-radius: 2px;
+    margin-bottom: 0.6rem;
+    white-space: nowrap;
+  }
+
+  .chapter-card-header {
+    font-family: var(--serif);
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--blue);
+    letter-spacing: 0.08em;
+    margin-bottom: 0.35rem;
+  }
+
+  .chapter-card-meta {
+    font-size: 0.66rem;
+    color: var(--green);
+    letter-spacing: 0.02em;
+    line-height: 1.6;
+    margin-bottom: 0.6rem;
+    font-weight: 600;
+  }
+
+  .chapter-card p {
+    font-size: 0.74rem;
+    color: var(--text-light);
+    line-height: 1.75;
+    text-align: left;
+  }
+
+  .invite-tags {
+    display: flex;
+    justify-content: center;
+    gap: 0.9rem;
+    flex-wrap: wrap;
+    margin-top: 1.6rem;
+    font-size: 0.72rem;
+    color: var(--text-light);
+    letter-spacing: 0.06em;
+  }
+
+  .invite-tags i {
+    font-style: normal;
+    color: rgba(31,122,90,0.45);
+    margin-right: 0.9rem;
+  }
+  .invite-tags span:last-child i { display: none; }
+
+  /* ═══════════ 3. TIMELINE ═══════════ */
+  .timeline-bg { background: var(--cream); }
+
+  .tl-group + .tl-group { margin-top: 2.2rem; }
+
+  .tl-phase {
+    display: flex;
+    align-items: baseline;
+    gap: 0.55rem;
+    padding-bottom: 0.55rem;
+    margin-bottom: 1.3rem;
+    border-bottom: 1px solid rgba(212,168,67,0.35);
+  }
+
+  .tl-phase-no {
+    font-size: 0.64rem;
+    letter-spacing: 0.12em;
+    color: var(--gold);
+    border: 1px solid rgba(212,168,67,0.55);
+    border-radius: 2px;
+    padding: 0.05rem 0.45rem;
+    white-space: nowrap;
+  }
+
+  .tl-phase-name {
+    font-family: var(--serif);
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: var(--blue);
+    letter-spacing: 0.1em;
+  }
+
+  .tl-phase-time {
+    margin-left: auto;
+    font-size: 0.7rem;
+    color: var(--text-light);
+    letter-spacing: 0.04em;
+    white-space: nowrap;
+  }
+
+  .timeline {
+    position: relative;
+    padding-left: 2.3rem;
+  }
+
+  .timeline::before {
+    content: '';
+    position: absolute;
+    left: 0.6rem;
+    top: 0.5rem;
+    bottom: 0.5rem;
+    width: 1px;
+    background: linear-gradient(180deg,
+      rgba(212,168,67,0.55) 0%,
+      rgba(10,42,94,0.28) 30%,
+      rgba(10,42,94,0.22) 70%,
+      rgba(31,122,90,0.45) 100%
+    );
+  }
+
+  .tl-item {
+    position: relative;
+    margin-bottom: 1.45rem;
+    padding-left: 0.9rem;
+  }
+
+  .tl-item:last-child { margin-bottom: 0; }
+
+  .tl-dot {
+    position: absolute;
+    left: -2.3rem;
+    top: 0.38rem;
+    width: 0.5rem;
+    height: 0.5rem;
+    border-radius: 50%;
+    background: var(--blue);
+    opacity: 0.45;
+    transform: translateX(0.25rem);
+  }
+
+  .tl-item.highlight {
+    background: rgba(10,42,94,0.035);
+    padding: 0.75rem 0.9rem 0.75rem 1.3rem;
+    border-radius: 6px;
+    margin-left: -0.5rem;
+  }
+
+  .tl-item.highlight .tl-dot {
+    width: 0.68rem;
+    height: 0.68rem;
+    background: var(--gold);
+    opacity: 1;
+    box-shadow: 0 0 0 4px rgba(212,168,67,0.2);
+    transform: translateX(0.34rem);
+    left: -2.1rem;
+  }
+
+  .tl-time {
+    font-size: 0.7rem;
+    font-weight: 600;
+    color: var(--text-light);
+    letter-spacing: 0.06em;
+    margin-bottom: 0.08rem;
+  }
+
+  .tl-item.highlight .tl-time { color: var(--gold); }
+
+  .tl-content {
+    font-size: 0.88rem;
+    color: var(--text);
+    line-height: 1.6;
+  }
+
+  .tl-item.highlight .tl-content {
+    font-weight: 700;
+    color: var(--blue);
+  }
+
+  .tl-note {
+    font-size: 0.7rem;
+    color: var(--text-light);
+    margin-top: 0.18rem;
+    line-height: 1.65;
+  }
+
+  .tl-transfer {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin: 1.8rem 0 2rem;
+    padding: 0.7rem 0.9rem;
+    border-radius: 6px;
+    border: 1px dashed rgba(31,122,90,0.45);
+    background: rgba(31,122,90,0.055);
+    font-size: 0.72rem;
+    line-height: 1.6;
+    color: var(--text);
+  }
+
+  .tl-transfer-time {
+    flex-shrink: 0;
+    font-weight: 700;
+    color: var(--green);
+    letter-spacing: 0.04em;
+  }
+
+  .tl-transfer-arrow {
+    flex-shrink: 0;
+    color: var(--green);
+    font-size: 0.8rem;
+  }
+
+  /* ═══════════ 4. LOCATION ═══════════ */
+  .location-bg { background: var(--white); }
+
+  .location-card {
+    background: var(--white);
+    border: 1px solid rgba(10,42,94,0.09);
+    border-radius: 10px;
+    padding: 1.6rem 1.4rem;
+    text-align: center;
+    box-shadow: 0 2px 12px rgba(10,42,94,0.04);
+  }
+
+  .location-tag {
+    display: inline-block;
+    font-size: 0.64rem;
+    letter-spacing: 0.1em;
+    color: var(--green);
+    background: rgba(31,122,90,0.08);
+    border-radius: 20px;
+    padding: 0.16rem 0.75rem;
+    margin-bottom: 0.7rem;
+  }
+
+  .location-name {
+    font-family: var(--serif);
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--blue);
+    margin-bottom: 0.3rem;
+    letter-spacing: 0.06em;
+  }
+
+  .location-divider {
+    width: 24px;
+    height: 1px;
+    background: var(--gold);
+    opacity: 0.55;
+    margin: 0.85rem auto;
+  }
+
+  .location-address {
+    font-size: 0.8rem;
+    color: var(--text);
+    line-height: 1.75;
+  }
+
+  .location-hint {
+    font-size: 0.7rem;
+    color: var(--text-light);
+    opacity: 0.85;
+    margin-top: 0.55rem;
+    line-height: 1.6;
+  }
+
+  .location-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    margin-top: 1rem;
+    padding: 0.42rem 1.15rem;
+    border: 1px solid rgba(31,122,90,0.45);
+    border-radius: 999px;
+    background: rgba(31,122,90,0.06);
+    color: var(--green);
+    font-size: 0.76rem;
+    font-weight: 600;
+    letter-spacing: 0.06em;
+    text-decoration: none;
+    transition: background 0.25s, color 0.25s, border-color 0.25s;
+  }
+
+  .location-link:hover {
+    background: var(--green);
+    border-color: var(--green);
+    color: var(--white);
+  }
+
+  .location-link svg { flex-shrink: 0; }
+
+  .location-note {
+    text-align: center;
+    font-size: 0.68rem;
+    color: var(--text-light);
+    opacity: 0.85;
+    margin-top: 1.1rem;
+    letter-spacing: 0.02em;
+  }
+
+  .location-transfer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.55rem;
+    padding: 1rem 0.5rem;
+    font-size: 0.7rem;
+    color: var(--green);
+    letter-spacing: 0.03em;
+    text-align: center;
+  }
+
+  .location-transfer-line {
+    width: 22px;
+    height: 1px;
+    background: repeating-linear-gradient(90deg, rgba(31,122,90,0.55) 0 4px, transparent 4px 7px);
+  }
+
+  /* ═══════════ 5. TIPS ═══════════ */
+  .tips-bg { background: var(--cream); }
+
+  .tips-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+
+  .tip-item {
+    display: flex;
+    gap: 0.75rem;
+    align-items: flex-start;
+    background: var(--white);
+    border: 1px solid rgba(10,42,94,0.07);
+    border-radius: 8px;
+    padding: 0.9rem 1rem;
+    font-size: 0.8rem;
+    line-height: 1.7;
+    color: var(--text);
+  }
+
+  .tip-no {
+    flex-shrink: 0;
+    width: 1.35rem;
+    height: 1.35rem;
+    border-radius: 50%;
+    border: 1px solid rgba(212,168,67,0.65);
+    color: var(--gold);
+    font-family: var(--serif);
+    font-size: 0.68rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 0.15rem;
+  }
+
+  /* ═══════════ 6. CONTACT ═══════════ */
+  .contact-bg { background: var(--white); }
+  .contact-bg .section-sub { margin-bottom: 0.2rem; }
+
+  .contact-card {
+    background: linear-gradient(180deg, #fbf9f4 0%, #f6f1e7 100%);
+    border: 1px solid rgba(212,168,67,0.28);
+    border-radius: 10px;
+    padding: 0.35rem 1.25rem;
+  }
+
+  .contact-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.8rem;
+    padding: 0.85rem 0;
+    border-bottom: 1px dashed rgba(10,42,94,0.14);
+  }
+
+  .contact-row:last-child { border-bottom: none; }
+
+  .contact-name {
+    font-family: var(--serif);
+    font-size: 0.98rem;
+    font-weight: 700;
+    color: var(--blue);
+    letter-spacing: 0.1em;
+    white-space: nowrap;
+  }
+
+  .contact-tel {
+    font-size: 0.88rem;
+    color: var(--green);
+    text-decoration: none;
+    letter-spacing: 0.03em;
+    font-variant-numeric: tabular-nums;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  .contact-tel:hover { color: var(--gold); }
+
+  /* ═══════════ 7. FOOTER ═══════════ */
+  .footer {
+    background: linear-gradient(180deg, var(--blue) 0%, var(--blue-deep) 100%);
+    color: rgba(212,168,67,0.75);
+    text-align: center;
+    padding: 2.4rem 1.5rem 2.2rem;
+    font-family: var(--serif);
+    font-size: 0.75rem;
+    letter-spacing: 0.1em;
+    line-height: 2;
+  }
+
+  .footer-name {
+    font-size: 0.86rem;
+    font-weight: 700;
+    color: var(--gold);
+    letter-spacing: 0.14em;
+  }
+
+  .footer-divider {
+    width: 30px;
+    height: 1px;
+    background: rgba(212,168,67,0.35);
+    margin: 0.75rem auto;
+  }
+
+  .footer-copy {
+    font-size: 0.64rem;
+    opacity: 0.5;
+    letter-spacing: 0.06em;
+    margin-top: 0.8rem;
+  }
+
+  /* ── Scroll reveal ── */
+  .reveal {
+    opacity: 0;
+    transform: translateY(22px);
+    transition: opacity 0.7s cubic-bezier(0.23, 1, 0.32, 1),
+                transform 0.7s cubic-bezier(0.23, 1, 0.32, 1);
+  }
+
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .reveal-delay-1 { transition-delay: 0.1s; }
+  .reveal-delay-2 { transition-delay: 0.2s; }
+  .reveal-delay-3 { transition-delay: 0.3s; }
+
+  @media (max-height: 720px) {
+    .hero { padding: 2rem 1.6rem 4.5rem; }
+    .hero-emblem { width: 56px; height: 56px; margin-bottom: 1rem; }
+    .hero-org { margin-bottom: 0.9rem; }
+    .hero-divider { margin-bottom: 0.9rem; }
+    .hero-title { font-size: 1.48rem; margin-bottom: 0.6rem; }
+    .hero-event { font-size: 0.72rem; line-height: 1.75; }
+    .hero-info { margin-top: 0.8rem; }
+    .hero-date { font-size: 1.2rem; }
+    .hero-subtitle { margin-top: 1rem; }
+    .hero-lines { height: 36%; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .reveal { opacity: 1; transform: none; transition: none; }
+    .hero-scroll { animation: none; }
+    html { scroll-behavior: auto; }
+  }
+
+  @media (max-width: 350px) {
+    .hero-title { font-size: 1.48rem; }
+    .chapter-cards { gap: 0.6rem; }
+    .chapter-card { padding: 1.1rem 0.65rem 1rem; }
+  }
+
+  /* PC tweaks */
+  @media (min-width: 481px) {
+    .page { border-radius: 4px; margin: 2rem auto; }
+    .hero { min-height: 90vh; border-radius: 4px 4px 0 0; }
+    .footer { border-radius: 0 0 4px 4px; }
+    .section { padding: 3.5rem 2.5rem; }
+    .hero-title { font-size: 2rem; }
+  }
+</style>
+</head>
+<body class="use-photo">
+
+<div class="page">
+
+  <!-- ═══════════ 1. HERO ═══════════ -->
+  <section class="hero">
+    <span class="photo-hint">将背景图保存为 assets/hero-bg.jpg 后刷新预览</span>
+
+    <!-- 线条版封面：一点透视球场线稿 -->
+    <svg class="hero-lines" viewBox="0 0 480 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="pitchFade" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#1f7a5a" stop-opacity="0"/>
+          <stop offset="0.45" stop-color="#1f7a5a" stop-opacity="0.10"/>
+          <stop offset="1" stop-color="#1f7a5a" stop-opacity="0.32"/>
+        </linearGradient>
+        <linearGradient id="lineFade" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#d4a843" stop-opacity="0"/>
+          <stop offset="0.3" stop-color="#d4a843" stop-opacity="0.42"/>
+          <stop offset="1" stop-color="#d4a843" stop-opacity="0.85"/>
+        </linearGradient>
+        <radialGradient id="greenGlow" cx="50%" cy="50%" r="50%">
+          <stop offset="0" stop-color="#2ea073" stop-opacity="0.26"/>
+          <stop offset="1" stop-color="#2ea073" stop-opacity="0"/>
+        </radialGradient>
+        <clipPath id="pitchClip">
+          <polygon points="163,210 317,210 560,400 -80,400"/>
+        </clipPath>
+      </defs>
+
+      <ellipse cx="240" cy="295" rx="300" ry="120" fill="url(#greenGlow)"/>
+
+      <!-- 草坪条纹（透视收敛于 240,110） -->
+      <g clip-path="url(#pitchClip)">
+        <polygon points="240,150 -80,400 -15,400" fill="#2ea073" opacity="0.07"/>
+        <polygon points="240,150 -15,400 55,400" fill="#ffffff" opacity="0.028"/>
+        <polygon points="240,150 55,400 125,400" fill="#2ea073" opacity="0.07"/>
+        <polygon points="240,150 125,400 190,400" fill="#ffffff" opacity="0.028"/>
+        <polygon points="240,150 190,400 240,400" fill="#2ea073" opacity="0.07"/>
+        <polygon points="240,150 240,400 290,400" fill="#ffffff" opacity="0.028"/>
+        <polygon points="240,150 290,400 355,400" fill="#2ea073" opacity="0.07"/>
+        <polygon points="240,150 355,400 425,400" fill="#ffffff" opacity="0.028"/>
+        <polygon points="240,150 425,400 495,400" fill="#2ea073" opacity="0.07"/>
+        <polygon points="240,150 495,400 560,400" fill="#ffffff" opacity="0.028"/>
+      </g>
+
+      <!-- 球场底面 -->
+      <polygon points="163,210 317,210 560,400 -80,400" fill="url(#pitchFade)" stroke="url(#lineFade)" stroke-width="1.2"/>
+
+      <!-- 球场标线 -->
+      <g fill="none" stroke="url(#lineFade)" stroke-width="1.1">
+        <line x1="80" y1="275" x2="400" y2="275"/>
+        <ellipse cx="240" cy="275" rx="44" ry="15"/>
+        <polygon points="192,218 288,218 307,245 173,245"/>
+        <polygon points="214,212 266,212 274,224 206,224"/>
+        <rect x="228" y="196" width="24" height="14"/>
+      </g>
+      <ellipse cx="240" cy="275" rx="3" ry="1.2" fill="#d4a843" opacity="0.75"/>
+    </svg>
+
+    <div class="hero-content">
+      <div class="hero-emblem" aria-hidden="true">
+        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.15" stroke-linejoin="round" stroke-linecap="round">
+          <circle cx="12" cy="12" r="9.2"/>
+          <path d="M12 7.6l4.2 3-1.6 4.9H9.4L7.8 10.6z"/>
+          <path d="M12 2.8v4.8M4.3 9.2l3.5 1.4M19.7 9.2l-3.5 1.4M6.6 19.6l2.8-4.1M17.4 19.6l-2.8-4.1"/>
+        </svg>
+      </div>
+      <div class="hero-org">大连理工大学东莞校友会</div>
+      <div class="hero-divider"></div>
+      <h1 class="hero-title">足聚湾区<span class="hero-title-dot">·</span>共赴新程</h1>
+      <div class="hero-event">
+        <span>2027年大连理工大学大湾区校友足球联赛</span>
+        <span>暨东莞校友会年会</span>
+      </div>
+      <div class="hero-divider"></div>
+      <div class="hero-info">
+        <div class="hero-date">2027年1月9日 · 周六</div>
+        <div class="hero-meta">14:00 — 21:00<br>月荷湖公园足球场 → 东莞松山湖喜悦酒店</div>
+      </div>
+      <div class="hero-subtitle">以球会友 · 以宴叙情</div>
+    </div>
+
+    <div class="hero-scroll" aria-hidden="true">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" opacity="0.75">
+        <path d="M12 5v14M5 12l7 7 7-7"/>
+      </svg>
+    </div>
+  </section>
+
+  <div class="section-transition trans-hero-intro"></div>
+
+  <!-- ═══════════ 2. 邀请函 ═══════════ -->
+  <section class="section invite-bg">
+    <h2 class="section-title reveal">邀请函</h2>
+    <div class="section-divider reveal reveal-delay-1"></div>
+
+    <div class="letter reveal reveal-delay-1">
+      <p class="letter-salute">亲爱的校友：</p>
+      <p>岁序更替，新程将启。2027年1月9日，大连理工大学大湾区校友足球联赛暨东莞校友会年会将如期而至。</p>
+      <p>绿茵场上，以球会友，重燃同窗热血；华灯之下，以宴叙情，细数一年收获。诚邀您携家人拨冗赴会，与湾区各城校友相聚松山湖，共赴这场属于大工人的年度之约。</p>
+      <p class="letter-sign">大连理工大学东莞校友会　敬邀<small>2026年12月</small></p>
+    </div>
+
+    <div class="chapter-cards">
+      <div class="chapter-card reveal reveal-delay-2">
+        <div class="chapter-card-label">第一篇章</div>
+        <div class="chapter-card-header">绿茵争锋</div>
+        <div class="chapter-card-meta">14:00–17:00<br>月荷湖公园足球场</div>
+        <p>大湾区各城市校友代表队齐聚月荷湖，小组赛、半决赛、决赛接连上演，争夺年度冠军杯与最佳球员、最佳射手等奖项。</p>
+      </div>
+      <div class="chapter-card reveal reveal-delay-3">
+        <div class="chapter-card-label">第二篇章</div>
+        <div class="chapter-card-header">年会家宴</div>
+        <div class="chapter-card-meta">17:15–21:00<br>东莞松山湖喜悦酒店</div>
+        <p>年度工作报告与表彰、校友才艺表演、多轮抽奖，举杯祝酒，共话新一年。</p>
+      </div>
+    </div>
+
+    <div class="invite-tags reveal reveal-delay-3">
+      <span>足球联赛<i>|</i></span>
+      <span>年度表彰<i>|</i></span>
+      <span>文艺表演<i>|</i></span>
+      <span>多轮抽奖</span>
+    </div>
+  </section>
+
+  <div class="section-transition trans-intro-timeline"></div>
+
+  <!-- ═══════════ 3. 活动日程 ═══════════ -->
+  <section class="section timeline-bg">
+    <h2 class="section-title reveal">活动日程</h2>
+    <p class="section-sub reveal reveal-delay-1">2027年1月9日（周六）· 14:00 — 21:00</p>
+    <div class="section-divider reveal reveal-delay-1"></div>
+
+    <!-- 第一篇章 -->
+    <div class="tl-group">
+      <div class="tl-phase reveal">
+        <span class="tl-phase-no">第一篇章</span>
+        <span class="tl-phase-name">足球联赛</span>
+        <span class="tl-phase-time">14:00 — 17:00</span>
+      </div>
+
+      <div class="timeline reveal reveal-delay-2">
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-time">14:00</div>
+          <div class="tl-content">签到入场</div>
+          <div class="tl-note">领取球衣、号码布及饮用水；校友及家属入场就座</div>
+        </div>
+
+        <div class="tl-item highlight">
+          <div class="tl-dot"></div>
+          <div class="tl-time">14:20</div>
+          <div class="tl-content">开幕仪式</div>
+          <div class="tl-note">主持人开场 · 介绍参赛队伍及嘉宾 · 会长及联赛组委会代表致辞</div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-time">14:35</div>
+          <div class="tl-content">集体合影</div>
+          <div class="tl-note">全体参赛队员及嘉宾合影</div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-time">14:40</div>
+          <div class="tl-content">小组赛 &amp; 半决赛</div>
+          <div class="tl-note">分组循环赛，视参赛队伍数量安排 1—2 场并行</div>
+        </div>
+
+        <div class="tl-item highlight">
+          <div class="tl-dot"></div>
+          <div class="tl-time">16:30</div>
+          <div class="tl-content">决赛</div>
+          <div class="tl-note">冠亚军争夺赛</div>
+        </div>
+
+        <div class="tl-item highlight">
+          <div class="tl-dot"></div>
+          <div class="tl-time">16:50</div>
+          <div class="tl-content">颁奖 &amp; 闭幕</div>
+          <div class="tl-note">冠、亚、季军奖杯 · 最佳球员 · 最佳射手 · 体育道德风尚奖</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 转场 -->
+    <div class="tl-transfer reveal">
+      <span class="tl-transfer-time">17:00 — 17:15</span>
+      <span class="tl-transfer-arrow">→</span>
+      <span>转场至喜悦酒店，可自驾或步行前往，两地相距较近</span>
+    </div>
+
+    <!-- 第二篇章 -->
+    <div class="tl-group">
+      <div class="tl-phase reveal">
+        <span class="tl-phase-no">第二篇章</span>
+        <span class="tl-phase-name">年会晚宴</span>
+        <span class="tl-phase-time">17:15 — 21:00</span>
+      </div>
+
+      <div class="timeline reveal reveal-delay-2">
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-time">17:15</div>
+          <div class="tl-content">签到入场</div>
+          <div class="tl-note">领取抽奖券 · 自由交流 · 合影留念</div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-time">17:30</div>
+          <div class="tl-content">开场 · 领导致辞</div>
+          <div class="tl-note">东莞校友会会长致辞 · 校友工作办公室领导致辞 · 大湾区校友联赛组委会致辞</div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-time">17:50</div>
+          <div class="tl-content">年度工作报告 &amp; 财务公示</div>
+          <div class="tl-note">2026—2027 年度工作总结及 2027—2028 年度工作展望 · 年度收支情况汇报</div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-time">18:15</div>
+          <div class="tl-content">表彰环节</div>
+          <div class="tl-note">年度优秀校友奖 · 热心贡献奖</div>
+        </div>
+
+        <div class="tl-item highlight">
+          <div class="tl-dot"></div>
+          <div class="tl-time">18:25</div>
+          <div class="tl-content">晚宴开席 · 祝酒</div>
+          <div class="tl-note">会长举杯，全体校友共同祝酒</div>
+        </div>
+
+        <div class="tl-item highlight">
+          <div class="tl-dot"></div>
+          <div class="tl-time">18:30</div>
+          <div class="tl-content">晚宴 · 文艺表演 · 多轮抽奖</div>
+          <div class="tl-note">校友才艺表演 · 幸运抽奖</div>
+        </div>
+
+        <div class="tl-item">
+          <div class="tl-dot"></div>
+          <div class="tl-time">20:00</div>
+          <div class="tl-content">闭幕 · 自由交流</div>
+          <div class="tl-note">各届校友自由交流、分组合影</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-transition trans-timeline-location"></div>
+
+  <!-- ═══════════ 4. 活动地点 ═══════════ -->
+  <section class="section location-bg">
+    <h2 class="section-title reveal">活动地点</h2>
+    <div class="section-divider reveal reveal-delay-1"></div>
+
+    <div class="location-card reveal reveal-delay-2">
+      <div class="location-tag">足球赛 · 14:00—17:00</div>
+      <div class="location-name">月荷湖公园足球场</div>
+      <div class="location-divider"></div>
+      <div class="location-address">松山湖 · 月荷湖公园内</div>
+      <div class="location-hint">导航请搜索「月荷湖公园足球场」</div>
+      <a class="location-link" href="https://uri.amap.com/search?keyword=%E6%9C%88%E8%8D%B7%E6%B9%96%E5%85%AC%E5%9B%AD%E8%B6%B3%E7%90%83%E5%9C%BA&amp;city=441900&amp;view=map&amp;src=dalianoa&amp;callnative=0" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        在高德地图中查看
+      </a>
+    </div>
+
+    <div class="location-transfer reveal reveal-delay-2">
+      <span class="location-transfer-line"></span>
+      <span>两地相距较近 · 赛后自驾或步行前往酒店</span>
+      <span class="location-transfer-line"></span>
+    </div>
+
+    <div class="location-card reveal reveal-delay-3">
+      <div class="location-tag">年会晚宴 · 17:15—21:00</div>
+      <div class="location-name">东莞松山湖喜悦酒店</div>
+      <div class="location-divider"></div>
+      <div class="location-address">松山湖 · 月荷湖畔</div>
+      <div class="location-hint">导航请搜索「松山湖喜悦酒店」<br>酒店门口设签到台，请留意现场指引</div>
+      <a class="location-link" href="https://uri.amap.com/search?keyword=%E6%9D%BE%E5%B1%B1%E6%B9%96%E5%96%9C%E6%82%A6%E9%85%92%E5%BA%97&amp;city=441900&amp;view=map&amp;src=dalianoa&amp;callnative=0" target="_blank" rel="noopener">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        在高德地图中查看
+      </a>
+    </div>
+
+    <p class="location-note reveal reveal-delay-3">未安装高德地图？用任意地图 App 搜索场地名称即可</p>
+  </section>
+
+  <div class="section-transition trans-location-tips"></div>
+
+  <!-- ═══════════ 5. 参会提示 ═══════════ -->
+  <section class="section tips-bg">
+    <h2 class="section-title reveal">参会提示</h2>
+    <div class="section-divider reveal reveal-delay-1"></div>
+
+    <div class="tips-list">
+      <div class="tip-item reveal reveal-delay-1">
+        <span class="tip-no">一</span>
+        <span>仅参加年会晚宴的校友，请于 17:15 前到东莞松山湖喜悦酒店签到入场。</span>
+      </div>
+      <div class="tip-item reveal reveal-delay-2">
+        <span class="tip-no">二</span>
+        <span>足球赛 17:00 结束后统一转场，两场地相距较近，可自驾或步行前往喜悦酒店。</span>
+      </div>
+      <div class="tip-item reveal reveal-delay-3">
+        <span class="tip-no">三</span>
+        <span>1 月天气寒冷，参赛校友请提前到场充分热身，注意保暖。</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-transition trans-tips-contact"></div>
+
+  <!-- ═══════════ 6. 会务联系 ═══════════ -->
+  <section class="section contact-bg">
+    <h2 class="section-title reveal">会务联系</h2>
+    <p class="section-sub reveal reveal-delay-1">如有疑问，请联系秘书处</p>
+    <div class="section-divider reveal reveal-delay-1"></div>
+
+    <div class="contact-card reveal reveal-delay-2">
+      <div class="contact-row">
+        <span class="contact-name">尚靖函</span>
+        <a class="contact-tel" href="tel:15998662933">15998662933</a>
+      </div>
+      <div class="contact-row">
+        <span class="contact-name">林大鹏</span>
+        <a class="contact-tel" href="tel:15641980066">15641980066</a>
+      </div>
+      <div class="contact-row">
+        <span class="contact-name">姜杉</span>
+        <a class="contact-tel" href="tel:18681151146">18681151146</a>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-transition trans-contact-footer"></div>
+
+  <!-- ═══════════ 7. 尾页 ═══════════ -->
+  <footer class="footer">
+    <div class="footer-name">大连理工大学东莞校友会</div>
+    <div class="footer-divider"></div>
+    <p>以球会友 · 以宴叙情</p>
+    <p class="footer-copy">Copyright &copy; 2027 大连理工大学东莞校友会</p>
+  </footer>
+
+</div>
+
+<script>
+  // ── 封面：默认图片版；index.html?hero=line 切回线条版备用 ──
+  (function () {
+    var params = new URLSearchParams(location.search);
+    if (params.get('hero') === 'line') {
+      document.body.classList.remove('use-photo');
+      return;
+    }
+    var probe = new Image();
+    probe.onload = function () { document.body.classList.add('photo-ready'); };
+    probe.src = 'assets/hero-bg.jpg';
+  })();
+
+  // ── Scroll Reveal ──
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduceMotion) {
+    document.querySelectorAll('.reveal').forEach(function (el) { el.classList.add('visible'); });
+  } else {
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {
+      threshold: 0.12,
+      rootMargin: '0px 0px -30px 0px'
+    });
+    document.querySelectorAll('.reveal').forEach(function (el) { observer.observe(el); });
+  }
+</script>
+
+</body>
+</html>
