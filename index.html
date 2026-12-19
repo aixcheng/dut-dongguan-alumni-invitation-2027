@@ -6,16 +6,19 @@
 <meta name="format-detection" content="telephone=no">
 <title>足聚湾区 · 共赴新程 — 2027年大连理工大学大湾区校友足球联赛暨东莞校友会年会</title>
 <meta name="description" content="2027年1月9日，大连理工大学大湾区校友足球联赛暨东莞校友会年会，诚邀各位校友携家人拨冗赴会。">
+<link rel="preload" as="image" href="assets/hero-bg.webp" type="image/webp">
 <style>
   @font-face {
     font-family: "Noto Serif SC";
-    src: url("fonts/NotoSerifSC-Regular.ttf") format("truetype");
+    src: url("fonts/NotoSerifSC-Regular.woff2") format("woff2"),
+         url("fonts/NotoSerifSC-Regular.ttf") format("truetype");
     font-weight: 400;
     font-display: swap;
   }
   @font-face {
     font-family: "Noto Serif SC";
-    src: url("fonts/NotoSerifSC-Bold.ttf") format("truetype");
+    src: url("fonts/NotoSerifSC-Bold.woff2") format("woff2"),
+         url("fonts/NotoSerifSC-Bold.ttf") format("truetype");
     font-weight: 600 700;
     font-display: swap;
   }
@@ -188,36 +191,36 @@
     50% { transform: translateX(-50%) translateY(7px); }
   }
 
-  /* Photo-hero variant (used by compare.html?hero=photo) */
-  body.use-photo .hero {
-    background:
-      linear-gradient(180deg, rgba(4,24,48,0.62) 0%, rgba(10,42,94,0.5) 45%, rgba(4,24,48,0.78) 100%),
-      url("assets/hero-bg.jpg") center/cover no-repeat,
-      linear-gradient(180deg, #041830 0%, var(--blue) 42%, #0d3470 100%);
+  /* Photo-hero variant: 独立图片层，图片就绪后淡入；加载期间只显示深蓝渐变底，不再闪现线条稿 */
+  .hero-photo { display: none; }
+  body.use-photo .hero-photo {
+    display: block;
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    opacity: 0;
+    transition: opacity 0.6s ease;
+    pointer-events: none;
+  }
+  body.use-photo.photo-ready .hero-photo { opacity: 1; }
+  .hero-photo picture, .hero-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+  .hero-photo img {
+    object-fit: cover;
+    object-position: center;
+  }
+  .hero-photo::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(4,24,48,0.62) 0%, rgba(10,42,94,0.5) 45%, rgba(4,24,48,0.78) 100%);
+    pointer-events: none;
   }
   body.use-photo .hero-lines { display: none; }
   body.use-photo .hero-content { text-shadow: 0 1px 10px rgba(4,24,48,0.6); }
-  body.use-photo:not(.photo-ready) .hero-lines {
-    display: block;
-    opacity: 0.25;
-  }
-  .photo-hint {
-    display: none;
-    position: absolute;
-    top: 0.8rem;
-    left: 50%;
-    transform: translateX(-50%);
-    z-index: 2;
-    font-size: 0.62rem;
-    letter-spacing: 0.04em;
-    color: rgba(255,255,255,0.75);
-    background: rgba(6,29,58,0.7);
-    border: 1px dashed rgba(255,255,255,0.3);
-    border-radius: 20px;
-    padding: 0.2rem 0.8rem;
-    white-space: nowrap;
-  }
-  body.use-photo:not(.photo-ready) .photo-hint { display: block; }
 
   /* ── Section transitions ── */
   .section-transition {
@@ -824,7 +827,13 @@
 
   <!-- ═══════════ 1. HERO ═══════════ -->
   <section class="hero">
-    <span class="photo-hint">将背景图保存为 assets/hero-bg.jpg 后刷新预览</span>
+    <!-- 图片版封面：webp 优先，jpg 兜底；load 后由 JS 加 photo-ready 淡入 -->
+    <div class="hero-photo" aria-hidden="true">
+      <picture>
+        <source srcset="assets/hero-bg.webp" type="image/webp">
+        <img src="assets/hero-bg.jpg" alt="" decoding="async" fetchpriority="high">
+      </picture>
+    </div>
 
     <!-- 线条版封面：一点透视球场线稿 -->
     <svg class="hero-lines" viewBox="0 0 480 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
@@ -1109,9 +1118,9 @@
 
   <div class="section-transition trans-location-tips"></div>
 
-  <!-- ═══════════ 5. 参会提示 ═══════════ -->
+  <!-- ═══════════ 5. 温馨提示 ═══════════ -->
   <section class="section tips-bg">
-    <h2 class="section-title reveal">参会提示</h2>
+    <h2 class="section-title reveal">温馨提示</h2>
     <div class="section-divider reveal reveal-delay-1"></div>
 
     <div class="tips-list">
@@ -1174,9 +1183,11 @@
       document.body.classList.remove('use-photo');
       return;
     }
-    var probe = new Image();
-    probe.onload = function () { document.body.classList.add('photo-ready'); };
-    probe.src = 'assets/hero-bg.jpg';
+    var img = document.querySelector('.hero-photo img');
+    if (!img) return;
+    function markReady() { document.body.classList.add('photo-ready'); }
+    if (img.complete && img.naturalWidth > 0) { markReady(); }
+    else { img.addEventListener('load', markReady); }
   })();
 
   // ── Scroll Reveal ──
