@@ -652,7 +652,104 @@
     background: repeating-linear-gradient(90deg, rgba(31,122,90,0.55) 0 4px, transparent 4px 7px);
   }
 
-  /* ═══════════ 5. TIPS ═══════════ */
+  /* ═══════════ 5. REGISTER ═══════════ */
+  .register-bg { background: var(--white); }
+
+  .register-card {
+    background: linear-gradient(180deg, #fbf9f4 0%, #f6f1e7 100%);
+    border: 1px solid rgba(212,168,67,0.32);
+    border-radius: 10px;
+    padding: 1.5rem 1.3rem 1.6rem;
+    text-align: center;
+  }
+
+  .register-facts {
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+  }
+
+  .register-fact { display: flex; flex-direction: column; align-items: center; }
+
+  .register-fact-label {
+    font-size: 0.82rem;
+    color: var(--gold);
+    letter-spacing: 0.12em;
+    font-weight: 600;
+    margin-bottom: 0.15rem;
+  }
+
+  .register-fact-value {
+    font-family: var(--serif);
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: var(--blue);
+    letter-spacing: 0.03em;
+    line-height: 1.5;
+  }
+
+  .register-fact-sub {
+    font-size: 0.8rem;
+    color: var(--text-light);
+    line-height: 1.6;
+    margin-top: 0.2rem;
+  }
+
+  .register-note {
+    font-size: 0.86rem;
+    color: var(--text);
+    line-height: 1.75;
+    margin-top: 1rem;
+    padding-top: 0.9rem;
+    border-top: 1px dashed rgba(10,42,94,0.14);
+  }
+
+  .register-qr {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 1.1rem 0 1.2rem;
+  }
+
+  .register-qr-box {
+    background: #fff;
+    padding: 8px;
+    border-radius: 10px;
+    border: 1px solid rgba(10,42,94,0.1);
+    box-shadow: 0 4px 14px rgba(10,42,94,0.08);
+    line-height: 0;
+  }
+
+  .register-qr-box img { width: 176px; height: 176px; display: block; }
+
+  .register-qr-tip {
+    margin-top: 0.55rem;
+    font-size: 0.84rem;
+    color: var(--text-light);
+    letter-spacing: 0.03em;
+  }
+
+  .btn-register {
+    display: inline-block;
+    padding: 0.85rem 2.4rem;
+    font-size: 1.02rem;
+    font-weight: 700;
+    font-family: var(--serif);
+    letter-spacing: 0.12em;
+    color: var(--white);
+    background: linear-gradient(135deg, var(--blue) 0%, #0d3470 100%);
+    border-radius: 8px;
+    text-decoration: none;
+    box-shadow: 0 4px 16px rgba(10,42,94,0.22);
+    transition: transform 0.25s, box-shadow 0.25s;
+  }
+
+  .btn-register:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(10,42,94,0.28);
+  }
+
+  /* ═══════════ 6. TIPS ═══════════ */
   .tips-bg { background: var(--cream); }
 
   .tips-list {
@@ -1116,9 +1213,40 @@
     <p class="location-note reveal reveal-delay-3">未安装高德地图？用任意地图 App 搜索场地名称即可</p>
   </section>
 
+  <!-- ═══════════ 5. 活动报名 ═══════════ -->
+  <section class="section register-bg">
+    <h2 class="section-title reveal">活动报名</h2>
+    <div class="section-divider reveal reveal-delay-1"></div>
+
+    <div class="register-card reveal reveal-delay-2">
+      <div class="register-facts">
+        <div class="register-fact">
+          <span class="register-fact-label">报名截止</span>
+          <span class="register-fact-value">2027年1月7日（周四）24:00</span>
+        </div>
+        <div class="register-fact">
+          <span class="register-fact-label">晚宴费用</span>
+          <span class="register-fact-value">150 元/人</span>
+          <span class="register-fact-sub">参加晚宴的校友及家属统一收取，不设免费人群</span>
+        </div>
+      </div>
+
+      <p class="register-note">请所有到场校友填写报名问卷（含足球赛参赛球员、观赛校友及家属），用于统计到场与用餐人数。</p>
+
+      <div class="register-qr">
+        <div class="register-qr-box">
+          <img src="assets/wjx-qrcode.png" alt="报名问卷二维码">
+        </div>
+        <div class="register-qr-tip">微信扫码 / 长按识别填写问卷</div>
+      </div>
+
+      <a class="btn-register" href="https://www.wjx.top/vm/hRSNMMq.aspx" target="_blank" rel="noopener">填写报名问卷</a>
+    </div>
+  </section>
+
   <div class="section-transition trans-location-tips"></div>
 
-  <!-- ═══════════ 5. 温馨提示 ═══════════ -->
+  <!-- ═══════════ 6. 温馨提示 ═══════════ -->
   <section class="section tips-bg">
     <h2 class="section-title reveal">温馨提示</h2>
     <div class="section-divider reveal reveal-delay-1"></div>
@@ -1141,7 +1269,7 @@
 
   <div class="section-transition trans-tips-contact"></div>
 
-  <!-- ═══════════ 6. 会务联系 ═══════════ -->
+  <!-- ═══════════ 7. 会务联系 ═══════════ -->
   <section class="section contact-bg">
     <h2 class="section-title reveal">会务联系</h2>
     <p class="section-sub reveal reveal-delay-1">如有疑问，请联系秘书处</p>
@@ -1165,7 +1293,7 @@
 
   <div class="section-transition trans-contact-footer"></div>
 
-  <!-- ═══════════ 7. 尾页 ═══════════ -->
+  <!-- ═══════════ 8. 尾页 ═══════════ -->
   <footer class="footer">
     <div class="footer-name">大连理工大学东莞校友会</div>
     <div class="footer-divider"></div>
