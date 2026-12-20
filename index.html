@@ -396,156 +396,92 @@
   }
   .invite-tags span:last-child i { display: none; }
 
-  /* ═══════════ 3. TIMELINE ═══════════ */
+  /* ═══════════ 3. SCHEDULE（只保留大致时间段） ═══════════ */
   .timeline-bg { background: var(--cream); }
 
-  .tl-group + .tl-group { margin-top: 2.2rem; }
-
-  .tl-phase {
+  .schedule-list {
     display: flex;
-    align-items: baseline;
-    gap: 0.55rem;
-    padding-bottom: 0.55rem;
-    margin-bottom: 1.3rem;
-    border-bottom: 1px solid rgba(212,168,67,0.35);
+    flex-direction: column;
+    gap: 1rem;
   }
 
-  .tl-phase-no {
-    font-size: 0.72rem;
-    letter-spacing: 0.12em;
-    color: var(--gold);
-    border: 1px solid rgba(212,168,67,0.55);
+  .schedule-card {
+    background: var(--white);
+    border: 1px solid rgba(10,42,94,0.09);
+    border-radius: 10px;
+    padding: 1.4rem 1.2rem 1.35rem;
+    text-align: center;
+    box-shadow: 0 2px 12px rgba(10,42,94,0.04);
+  }
+
+  .schedule-tag {
+    display: inline-block;
+    font-size: 0.74rem;
+    letter-spacing: 0.14em;
+    color: #94701e;
+    border: 1px solid rgba(212,168,67,0.65);
     border-radius: 2px;
-    padding: 0.05rem 0.45rem;
-    white-space: nowrap;
+    padding: 0.1rem 0.6rem;
+    margin-bottom: 0.55rem;
   }
 
-  .tl-phase-name {
+  .schedule-name {
     font-family: var(--serif);
-    font-size: 1.18rem;
+    font-size: 1.32rem;
     font-weight: 700;
     color: var(--blue);
-    letter-spacing: 0.1em;
+    letter-spacing: 0.12em;
+    margin-bottom: 0.2rem;
   }
 
-  .tl-phase-time {
-    margin-left: auto;
-    font-size: 0.82rem;
-    color: var(--text-light);
+  .schedule-time {
+    font-family: var(--serif);
+    font-size: 1.55rem;
+    font-weight: 700;
+    color: var(--blue);
     letter-spacing: 0.04em;
-    white-space: nowrap;
+    line-height: 1.45;
   }
 
-  .timeline {
-    position: relative;
-    padding-left: 2.3rem;
-  }
-
-  .timeline::before {
-    content: '';
-    position: absolute;
-    left: 0.6rem;
-    top: 0.5rem;
-    bottom: 0.5rem;
-    width: 1px;
-    background: linear-gradient(180deg,
-      rgba(212,168,67,0.55) 0%,
-      rgba(10,42,94,0.28) 30%,
-      rgba(10,42,94,0.22) 70%,
-      rgba(31,122,90,0.45) 100%
-    );
-  }
-
-  .tl-item {
-    position: relative;
-    margin-bottom: 1.45rem;
-    padding-left: 0.9rem;
-  }
-
-  .tl-item:last-child { margin-bottom: 0; }
-
-  .tl-dot {
-    position: absolute;
-    left: -2.3rem;
-    top: 0.38rem;
-    width: 0.5rem;
-    height: 0.5rem;
-    border-radius: 50%;
-    background: var(--blue);
-    opacity: 0.45;
-    transform: translateX(0.25rem);
-  }
-
-  .tl-item.highlight {
-    background: rgba(10,42,94,0.035);
-    padding: 0.75rem 0.9rem 0.75rem 1.3rem;
-    border-radius: 6px;
-    margin-left: -0.5rem;
-  }
-
-  .tl-item.highlight .tl-dot {
-    width: 0.68rem;
-    height: 0.68rem;
-    background: var(--gold);
-    opacity: 1;
-    box-shadow: 0 0 0 4px rgba(212,168,67,0.2);
-    transform: translateX(0.34rem);
-    left: -2.1rem;
-  }
-
-  .tl-time {
-    font-size: 0.82rem;
+  .schedule-place {
+    font-size: 0.98rem;
+    color: var(--green);
     font-weight: 600;
+    margin-top: 0.28rem;
+    letter-spacing: 0.02em;
+  }
+
+  .schedule-desc {
+    font-size: 0.88rem;
     color: var(--text-light);
-    letter-spacing: 0.06em;
-    margin-bottom: 0.08rem;
+    line-height: 1.75;
+    margin-top: 0.55rem;
   }
 
-  .tl-item.highlight .tl-time { color: var(--gold); }
-
-  .tl-content {
-    font-size: 1rem;
-    color: var(--text);
-    line-height: 1.6;
-  }
-
-  .tl-item.highlight .tl-content {
-    font-weight: 700;
-    color: var(--blue);
-  }
-
-  .tl-note {
-    font-size: 0.84rem;
-    color: var(--text-light);
-    margin-top: 0.2rem;
+  .schedule-transfer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.45rem;
+    flex-wrap: wrap;
+    text-align: center;
+    font-size: 0.86rem;
+    color: var(--green);
+    padding: 0.1rem 0.3rem;
     line-height: 1.7;
   }
 
-  .tl-transfer {
-    display: flex;
-    align-items: center;
-    gap: 0.6rem;
-    margin: 1.8rem 0 2rem;
-    padding: 0.7rem 0.9rem;
-    border-radius: 6px;
-    border: 1px dashed rgba(31,122,90,0.45);
-    background: rgba(31,122,90,0.055);
-    font-size: 0.84rem;
-    line-height: 1.65;
-    color: var(--text);
-  }
-
-  .tl-transfer-time {
-    flex-shrink: 0;
+  .schedule-transfer b {
     font-weight: 700;
-    color: var(--green);
-    letter-spacing: 0.04em;
+    letter-spacing: 0.03em;
   }
 
-  .tl-transfer-arrow {
-    flex-shrink: 0;
-    color: var(--green);
-    font-size: 0.92rem;
+  .schedule-note {
+    text-align: center;
+    font-size: 0.8rem;
+    color: var(--text-light);
+    margin-top: 1.1rem;
+    letter-spacing: 0.02em;
   }
 
   /* ═══════════ 4. LOCATION ═══════════ */
@@ -988,7 +924,7 @@
       <div class="hero-divider"></div>
       <div class="hero-info">
         <div class="hero-date">2027年1月9日 · 周六</div>
-        <div class="hero-meta">14:00 — 21:00<br>月荷湖公园足球场 → 东莞松山湖喜悦酒店</div>
+        <div class="hero-meta">14:30 — 21:00<br>月荷湖公园足球场 → 东莞松山湖喜悦酒店</div>
       </div>
       <div class="hero-subtitle">以球会友 · 以宴叙情</div>
     </div>
@@ -1018,13 +954,13 @@
       <div class="chapter-card reveal reveal-delay-2">
         <div class="chapter-card-label">第一篇章</div>
         <div class="chapter-card-header">绿茵争锋</div>
-        <div class="chapter-card-meta">14:00–17:00<br>月荷湖公园足球场</div>
-        <p>大湾区各城市校友代表队齐聚月荷湖，小组赛、半决赛、决赛接连上演，争夺年度冠军杯与最佳球员、最佳射手等奖项。</p>
+        <div class="chapter-card-meta">14:30–17:30<br>月荷湖公园足球场</div>
+        <p>深圳、珠海、广州、东莞四支校友足球队齐聚月荷湖，单循环对阵，以球会友。</p>
       </div>
       <div class="chapter-card reveal reveal-delay-3">
         <div class="chapter-card-label">第二篇章</div>
         <div class="chapter-card-header">年会家宴</div>
-        <div class="chapter-card-meta">17:15–21:00<br>东莞松山湖喜悦酒店</div>
+        <div class="chapter-card-meta">18:00–21:00<br>东莞松山湖喜悦酒店</div>
         <p>年度工作报告与表彰、校友才艺表演、多轮抽奖，举杯祝酒，共话新一年。</p>
       </div>
     </div>
@@ -1039,131 +975,36 @@
 
   <div class="section-transition trans-intro-timeline"></div>
 
-  <!-- ═══════════ 3. 活动日程 ═══════════ -->
+  <!-- ═══════════ 3. 活动安排（只保留大致时间段） ═══════════ -->
   <section class="section timeline-bg">
-    <h2 class="section-title reveal">活动日程</h2>
-    <p class="section-sub reveal reveal-delay-1">2027年1月9日（周六）· 14:00 — 21:00</p>
+    <h2 class="section-title reveal">活动安排</h2>
+    <p class="section-sub reveal reveal-delay-1">2027年1月9日（周六）· 14:30 — 21:00</p>
     <div class="section-divider reveal reveal-delay-1"></div>
 
-    <!-- 第一篇章 -->
-    <div class="tl-group">
-      <div class="tl-phase reveal">
-        <span class="tl-phase-no">第一篇章</span>
-        <span class="tl-phase-name">足球联赛</span>
-        <span class="tl-phase-time">14:00 — 17:00</span>
+    <div class="schedule-list">
+      <div class="schedule-card reveal reveal-delay-2">
+        <div class="schedule-tag">第一篇章</div>
+        <div class="schedule-name">足球赛</div>
+        <div class="schedule-time">14:30 — 17:30</div>
+        <div class="schedule-place">月荷湖公园足球场</div>
+        <p class="schedule-desc">深圳、珠海、广州、东莞四支校友足球队齐聚月荷湖，单循环对阵，以球会友</p>
       </div>
 
-      <div class="timeline reveal reveal-delay-2">
-        <div class="tl-item">
-          <div class="tl-dot"></div>
-          <div class="tl-time">14:00</div>
-          <div class="tl-content">签到入场</div>
-          <div class="tl-note">领取球衣、号码布及饮用水；校友及家属入场就座</div>
-        </div>
+      <div class="schedule-transfer reveal reveal-delay-2">
+        <b>17:30 — 18:00</b>
+        <span>· 步行约 5 分钟前往喜悦酒店</span>
+      </div>
 
-        <div class="tl-item highlight">
-          <div class="tl-dot"></div>
-          <div class="tl-time">14:20</div>
-          <div class="tl-content">开幕仪式</div>
-          <div class="tl-note">主持人开场 · 介绍参赛队伍及嘉宾 · 会长及联赛组委会代表致辞</div>
-        </div>
-
-        <div class="tl-item">
-          <div class="tl-dot"></div>
-          <div class="tl-time">14:35</div>
-          <div class="tl-content">集体合影</div>
-          <div class="tl-note">全体参赛队员及嘉宾合影</div>
-        </div>
-
-        <div class="tl-item">
-          <div class="tl-dot"></div>
-          <div class="tl-time">14:40</div>
-          <div class="tl-content">小组赛 &amp; 半决赛</div>
-          <div class="tl-note">分组循环赛，视参赛队伍数量安排 1—2 场并行</div>
-        </div>
-
-        <div class="tl-item highlight">
-          <div class="tl-dot"></div>
-          <div class="tl-time">16:30</div>
-          <div class="tl-content">决赛</div>
-          <div class="tl-note">冠亚军争夺赛</div>
-        </div>
-
-        <div class="tl-item highlight">
-          <div class="tl-dot"></div>
-          <div class="tl-time">16:50</div>
-          <div class="tl-content">颁奖 &amp; 闭幕</div>
-          <div class="tl-note">冠、亚、季军奖杯 · 最佳球员 · 最佳射手 · 体育道德风尚奖</div>
-        </div>
+      <div class="schedule-card reveal reveal-delay-3">
+        <div class="schedule-tag">第二篇章</div>
+        <div class="schedule-name">年会晚宴</div>
+        <div class="schedule-time">18:00 — 21:00</div>
+        <div class="schedule-place">东莞松山湖喜悦酒店</div>
+        <p class="schedule-desc">举杯祝酒，共话新一年</p>
       </div>
     </div>
 
-    <!-- 转场 -->
-    <div class="tl-transfer reveal">
-      <span class="tl-transfer-time">17:00 — 17:15</span>
-      <span class="tl-transfer-arrow">→</span>
-      <span>转场至喜悦酒店，可自驾或步行前往，两地相距较近</span>
-    </div>
-
-    <!-- 第二篇章 -->
-    <div class="tl-group">
-      <div class="tl-phase reveal">
-        <span class="tl-phase-no">第二篇章</span>
-        <span class="tl-phase-name">年会晚宴</span>
-        <span class="tl-phase-time">17:15 — 21:00</span>
-      </div>
-
-      <div class="timeline reveal reveal-delay-2">
-        <div class="tl-item">
-          <div class="tl-dot"></div>
-          <div class="tl-time">17:15</div>
-          <div class="tl-content">签到入场</div>
-          <div class="tl-note">领取抽奖券 · 自由交流 · 合影留念</div>
-        </div>
-
-        <div class="tl-item">
-          <div class="tl-dot"></div>
-          <div class="tl-time">17:30</div>
-          <div class="tl-content">开场 · 领导致辞</div>
-          <div class="tl-note">东莞校友会会长致辞 · 校友工作办公室领导致辞 · 大湾区校友联赛组委会致辞</div>
-        </div>
-
-        <div class="tl-item">
-          <div class="tl-dot"></div>
-          <div class="tl-time">17:50</div>
-          <div class="tl-content">年度工作报告 &amp; 财务公示</div>
-          <div class="tl-note">2026—2027 年度工作总结及 2027—2028 年度工作展望 · 年度收支情况汇报</div>
-        </div>
-
-        <div class="tl-item">
-          <div class="tl-dot"></div>
-          <div class="tl-time">18:15</div>
-          <div class="tl-content">表彰环节</div>
-          <div class="tl-note">年度优秀校友奖 · 热心贡献奖</div>
-        </div>
-
-        <div class="tl-item highlight">
-          <div class="tl-dot"></div>
-          <div class="tl-time">18:25</div>
-          <div class="tl-content">晚宴开席 · 祝酒</div>
-          <div class="tl-note">会长举杯，全体校友共同祝酒</div>
-        </div>
-
-        <div class="tl-item highlight">
-          <div class="tl-dot"></div>
-          <div class="tl-time">18:30</div>
-          <div class="tl-content">晚宴 · 文艺表演 · 多轮抽奖</div>
-          <div class="tl-note">校友才艺表演 · 幸运抽奖</div>
-        </div>
-
-        <div class="tl-item">
-          <div class="tl-dot"></div>
-          <div class="tl-time">20:00</div>
-          <div class="tl-content">闭幕 · 自由交流</div>
-          <div class="tl-note">各届校友自由交流、分组合影</div>
-        </div>
-      </div>
-    </div>
+    <p class="schedule-note reveal reveal-delay-3">以上为大致时间段，具体环节以现场安排为准</p>
   </section>
 
   <div class="section-transition trans-timeline-location"></div>
@@ -1174,7 +1015,7 @@
     <div class="section-divider reveal reveal-delay-1"></div>
 
     <div class="location-card reveal reveal-delay-2">
-      <div class="location-tag">足球赛 · 14:00—17:00</div>
+      <div class="location-tag">足球赛 · 14:30—17:30</div>
       <div class="location-name">月荷湖公园足球场</div>
       <div class="location-divider"></div>
       <div class="location-address">松山湖 · 月荷湖公园内</div>
@@ -1187,12 +1028,12 @@
 
     <div class="location-transfer reveal reveal-delay-2">
       <span class="location-transfer-line"></span>
-      <span>两地相距较近 · 赛后自驾或步行前往酒店</span>
+      <span>步行约 5 分钟 · 赛后前往喜悦酒店</span>
       <span class="location-transfer-line"></span>
     </div>
 
     <div class="location-card reveal reveal-delay-3">
-      <div class="location-tag">年会晚宴 · 17:15—21:00</div>
+      <div class="location-tag">年会晚宴 · 18:00—21:00</div>
       <div class="location-name">东莞松山湖喜悦酒店</div>
       <div class="location-divider"></div>
       <div class="location-address">松山湖 · 月荷湖畔</div>
@@ -1246,11 +1087,11 @@
     <div class="tips-list">
       <div class="tip-item reveal reveal-delay-1">
         <span class="tip-no">一</span>
-        <span>仅参加年会晚宴的校友，请于 17:15 前到东莞松山湖喜悦酒店签到入场。</span>
+        <span>仅参加年会晚宴的校友，请于 18:00 前到东莞松山湖喜悦酒店签到入场。</span>
       </div>
       <div class="tip-item reveal reveal-delay-2">
         <span class="tip-no">二</span>
-        <span>足球赛 17:00 结束后统一转场，两场地相距较近，可自驾或步行前往喜悦酒店。</span>
+        <span>足球赛 17:30 结束后统一转场，喜悦酒店距球场步行约 5 分钟。</span>
       </div>
       <div class="tip-item reveal reveal-delay-3">
         <span class="tip-no">三</span>
