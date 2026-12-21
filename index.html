@@ -603,7 +603,7 @@
     background: linear-gradient(180deg, #fbf9f4 0%, #f6f1e7 100%);
     border: 1px solid rgba(212,168,67,0.32);
     border-radius: 10px;
-    padding: 1.5rem 1.3rem 1.6rem;
+    padding: 1.5rem 1.2rem 1.6rem;
     text-align: center;
   }
 
@@ -611,7 +611,7 @@
     display: grid;
     grid-template-columns: max-content minmax(0, 1fr);
     align-items: baseline;
-    column-gap: 0.55rem;
+    column-gap: 0.35rem;
     row-gap: 0.55rem;
     padding-bottom: 1rem;
     border-bottom: 1px dashed rgba(10,42,94,0.14);
@@ -621,11 +621,11 @@
     justify-self: start;
     font-size: 0.78rem;
     font-weight: 600;
-    letter-spacing: 0.1em;
+    letter-spacing: 0.06em;
     color: #fff;
     background: var(--blue);
     border-radius: 3px;
-    padding: 0.08rem 0.5rem;
+    padding: 0.08rem 0.36rem;
     white-space: nowrap;
     line-height: 1.6;
   }
@@ -634,18 +634,19 @@
     font-size: 0.95rem;
     font-weight: 700;
     color: var(--blue);
-    letter-spacing: 0.02em;
+    letter-spacing: 0;
     line-height: 1.6;
     text-align: left;
   }
 
-  .register-free-note {
-    font-size: 0.84rem;
-    font-weight: 600;
+  .register-free-inline {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 500;
     color: var(--green);
+    letter-spacing: 0;
     line-height: 1.6;
-    letter-spacing: 0.02em;
-    text-align: left;
+    white-space: nowrap;
   }
 
   .register-note {
@@ -851,6 +852,7 @@
   }
 
   @media (max-width: 350px) {
+    .register-free-inline { white-space: normal; }
     .hero-title { font-size: 1.56rem; }
     .hero-event { font-size: 0.8rem; }
     .hero-meta { font-size: 0.84rem; }
@@ -1080,9 +1082,7 @@
         <span class="register-info-label">报名截止</span>
         <span class="register-info-value">2027年1月7日（周四）24:00</span>
         <span class="register-info-label">晚宴费用</span>
-        <span class="register-info-value">150 元/人</span>
-        <span></span>
-        <span class="register-free-note">足球联赛参赛队员免晚宴费用</span>
+        <span class="register-info-value">150 元/人<span class="register-free-inline">（足球联赛成员免晚宴费用）</span></span>
       </div>
 
       <p class="register-note">请所有到场校友填写报名问卷（含足球赛参赛球员、观赛校友及家属），用于统计到场与用餐人数。</p>
