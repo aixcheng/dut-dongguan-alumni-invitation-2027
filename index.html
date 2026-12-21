@@ -607,50 +607,53 @@
     text-align: center;
   }
 
-  .register-facts {
-    display: flex;
-    flex-direction: column;
-    gap: 0.85rem;
+  .register-info {
+    display: grid;
+    grid-template-columns: max-content minmax(0, 1fr);
+    align-items: baseline;
+    column-gap: 0.35rem;
+    row-gap: 0.55rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px dashed rgba(10,42,94,0.14);
   }
 
-  .register-fact {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-  }
-
-  .register-fact-label {
-    font-size: 0.82rem;
-    color: #94701e;
-    letter-spacing: 0.12em;
+  .register-info-label {
+    justify-self: start;
+    font-size: 0.78rem;
     font-weight: 600;
-    margin-bottom: 0.15rem;
+    letter-spacing: 0.06em;
+    color: #fff;
+    background: var(--blue);
+    border-radius: 3px;
+    padding: 0.08rem 0.36rem;
+    white-space: nowrap;
+    line-height: 1.6;
   }
 
-  .register-fact-value {
-    font-family: var(--serif);
-    font-size: 1.1rem;
+  .register-info-value {
+    font-size: 0.95rem;
     font-weight: 700;
     color: var(--blue);
-    letter-spacing: 0.03em;
-    line-height: 1.5;
+    letter-spacing: 0;
+    line-height: 1.6;
+    text-align: left;
   }
 
-  .register-fact-sub {
-    font-size: 0.8rem;
+  .register-free-inline {
+    display: inline-block;
+    font-size: 0.75rem;
     font-weight: 500;
     color: var(--green);
+    letter-spacing: 0;
     line-height: 1.6;
-    margin-top: 0.15rem;
+    white-space: nowrap;
   }
 
   .register-note {
     font-size: 0.86rem;
     color: var(--text);
     line-height: 1.75;
-    margin-top: 1rem;
-    padding-top: 0.9rem;
-    border-top: 1px dashed rgba(10,42,94,0.14);
+    margin-top: 0.9rem;
   }
 
   .register-qr {
@@ -849,6 +852,7 @@
   }
 
   @media (max-width: 350px) {
+    .register-free-inline { white-space: normal; }
     .hero-title { font-size: 1.56rem; }
     .hero-event { font-size: 0.8rem; }
     .hero-meta { font-size: 0.84rem; }
@@ -1074,16 +1078,11 @@
     <div class="section-divider reveal reveal-delay-1"></div>
 
     <div class="register-card reveal reveal-delay-2">
-      <div class="register-facts">
-        <div class="register-fact">
-          <span class="register-fact-label">报名截止</span>
-          <span class="register-fact-value">2027年1月7日（周四）24:00</span>
-        </div>
-        <div class="register-fact">
-          <span class="register-fact-label">晚宴费用</span>
-          <span class="register-fact-value">150 元/人</span>
-          <span class="register-fact-sub">（足球联赛成员免晚宴费用）</span>
-        </div>
+      <div class="register-info">
+        <span class="register-info-label">报名截止</span>
+        <span class="register-info-value">2027年1月7日（周四）24:00</span>
+        <span class="register-info-label">晚宴费用</span>
+        <span class="register-info-value">150 元/人<span class="register-free-inline">（足球联赛成员免晚宴费用）</span></span>
       </div>
 
       <p class="register-note">请所有到场校友填写报名问卷（含足球赛参赛球员、观赛校友及家属），用于统计到场与用餐人数。</p>
