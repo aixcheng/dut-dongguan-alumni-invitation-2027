@@ -610,7 +610,8 @@
   .register-info {
     display: flex;
     flex-direction: column;
-    gap: 0.5rem;
+    align-items: center;
+    gap: 0.6rem;
     padding-bottom: 1rem;
     border-bottom: 1px dashed rgba(10,42,94,0.14);
   }
@@ -643,42 +644,8 @@
     letter-spacing: 0.02em;
   }
 
-  .register-info-row.is-event .register-info-label {
-    color: var(--text-light);
-    background: transparent;
-    border: 1px solid rgba(10,42,94,0.25);
-  }
-
-  .register-info-row.is-event .register-info-value {
-    font-size: 0.86rem;
-    font-weight: 400;
-    color: var(--text-light);
-  }
-
-  .register-fee {
-    padding: 1rem 0 0.1rem;
-  }
-
-  .register-fee-label {
-    font-size: 0.82rem;
-    color: #94701e;
-    letter-spacing: 0.14em;
-    font-weight: 600;
-    margin-bottom: 0.1rem;
-  }
-
-  .register-fee-value {
-    font-family: var(--serif);
-    font-size: 1.3rem;
-    font-weight: 700;
-    color: var(--blue);
-    letter-spacing: 0.03em;
-    line-height: 1.45;
-  }
-
-  .register-fee-free {
-    display: inline-block;
-    margin-top: 0.5rem;
+  .register-free {
+    margin-top: 0.1rem;
     padding: 0.16rem 0.85rem;
     border-radius: 999px;
     border: 1px solid rgba(31,122,90,0.3);
@@ -694,9 +661,7 @@
     font-size: 0.86rem;
     color: var(--text);
     line-height: 1.75;
-    margin-top: 0.95rem;
-    padding-top: 0.85rem;
-    border-top: 1px dashed rgba(10,42,94,0.14);
+    margin-top: 0.9rem;
   }
 
   .register-qr {
@@ -895,8 +860,6 @@
   }
 
   @media (max-width: 350px) {
-    .register-info-row.is-event { flex-direction: column; gap: 0.15rem; }
-    .register-info-row.is-event .register-info-value { font-size: 0.8rem; letter-spacing: 0; }
     .hero-title { font-size: 1.56rem; }
     .hero-event { font-size: 0.8rem; }
     .hero-meta { font-size: 0.84rem; }
@@ -1127,16 +1090,11 @@
           <span class="register-info-label">报名截止</span>
           <span class="register-info-value">2027年1月7日（周四）24:00</span>
         </div>
-        <div class="register-info-row is-event">
-          <span class="register-info-label">活动时间</span>
-          <span class="register-info-value">2027年1月9日（周六）14:00—21:00</span>
+        <div class="register-info-row">
+          <span class="register-info-label">晚宴费用</span>
+          <span class="register-info-value">150 元/人</span>
         </div>
-      </div>
-
-      <div class="register-fee">
-        <div class="register-fee-label">晚宴费用</div>
-        <div class="register-fee-value">150 元/人</div>
-        <div class="register-fee-free">足球联赛参赛队员免晚宴费用</div>
+        <div class="register-free">足球联赛参赛队员免晚宴费用</div>
       </div>
 
       <p class="register-note">请所有到场校友填写报名问卷（含足球赛参赛球员、观赛校友及家属），用于统计到场与用餐人数。</p>
